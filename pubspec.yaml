@@ -1,6 +1,6 @@
 name: flutter_api
-description: A REST API Connector, you can connect your Flutter Project to any endpoint easily.
-version: 0.0.4-dev.1
+description: A modern REST API Connector for Flutter. Connect your Flutter Project to any endpoint with enhanced features like retry logic, interceptors, timeout configuration, and comprehensive error handling.
+version: 1.0.0
 repository: https://github.com/luxomansilla/flutter_api
 issue_tracker: https://github.com/luxomansilla/flutter_api/issues
 
